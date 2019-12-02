@@ -2,7 +2,7 @@
 https://docs.docker.com/v17.12/install/#server
 https://docs.docker.com/v17.12/install/linux/docker-ce/debian/#set-up-the-repository
 ## remove any possibly previous installed
-- `sudo apt-get remove docker docker-engine docker.io`
+`sudo apt-get remove docker docker-engine docker.io`
 ## install official docker repo
 - `sudo apt-get install \
      apt-transport-https \
@@ -30,7 +30,7 @@ https://docs.docker.com/v17.12/install/linux/docker-ce/debian/#set-up-the-reposi
 # install LMPCS
 `git clone https://github.com/loki-project/loki-messenger-public-server.git`
 # install LMPCS git submodules
-`git submodule init`
-`git submodule update`
+- `git submodule init`
+- `git submodule update`
 # start it
 `docker-compose up`
