@@ -33,5 +33,7 @@ Use this guide for additional troubleshooting help: https://docs.docker.com/v17.
 # install LMPCS git submodules
 - `git submodule init`
 - `git submodule update`
+# make sure permissions on acme.json is correct
+`chmod 600 docker/acme.json`
 # start it
-`docker-compose up`
+`EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose up`
