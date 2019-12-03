@@ -2,7 +2,7 @@
 for non-debian installation instructions of Docker: https://docs.docker.com/v17.12/install/#server
 
 Use this guide for additional troubleshooting help: https://docs.docker.com/v17.12/install/linux/docker-ce/debian/#set-up-the-repository
-## remove any possibly previous installed
+## remove any possibly previously installed docker installations
 `sudo apt-get remove docker docker-engine docker.io`
 ## install official docker repo
 - `sudo apt-get install \
