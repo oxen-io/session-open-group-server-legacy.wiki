@@ -17,7 +17,7 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 ## install and test docker
 - `apt-get update`
 - `sudo apt-get install docker-ce`
-- `docker run hello-world`
+- To check to make sure it's all working: `docker run hello-world`
 
 # install docker-compose
 
