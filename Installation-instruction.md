@@ -8,15 +8,14 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 ## install official docker repo
 - `sudo apt-get update`
 - `sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common`
-### Debian
+### For Debian
 - `curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -`
 - `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"`
-### Ubuntu
+### For Ubuntu
 - `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
 - `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
-## Continue
-- `apt-get update`
 ## install and test docker
+- `apt-get update`
 - `sudo apt-get install docker-ce`
 - `docker run hello-world`
 
