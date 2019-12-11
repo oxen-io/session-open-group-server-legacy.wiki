@@ -6,17 +6,17 @@ Use this guide for additional troubleshooting help: https://docs.docker.com/v17.
 `sudo apt-get remove docker docker-engine docker.io`
 ## install official docker repo
 - `sudo apt-get update`
-- `sudo apt-get install \
+- ```sudo apt-get install \
      apt-transport-https \
      ca-certificates \
      curl \
      gnupg2 \
-     software-properties-common`
+     software-properties-common```
 - `curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -`
-- `sudo add-apt-repository \
+- ```sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/debian \
    $(lsb_release -cs) \
-   stable"`
+   stable"```
 - `apt-get update`
 ## install and test docker
 - `sudo apt-get install docker-ce`
