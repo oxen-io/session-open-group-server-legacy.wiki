@@ -1,14 +1,20 @@
 # install docker (debian)
-for non-debian installation instructions of Docker: https://docs.docker.com/v17.12/install/#server
+for non-debian-based installation instructions of Docker: https://docs.docker.com/v17.12/install/#server
 
 Use this guide for additional troubleshooting help: https://docs.docker.com/v17.12/install/linux/docker-ce/debian/#set-up-the-repository
+or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 ## remove any possibly previously installed docker installations
 `sudo apt-get remove docker docker-engine docker.io`
 ## install official docker repo
 - `sudo apt-get update`
 - `sudo apt-get install apt-transport-https ca-certificates curl gnupg2 software-properties-common`
+### Debian
 - `curl -fsSL https://download.docker.com/linux/debian/gpg | sudo apt-key add -`
 - `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/debian $(lsb_release -cs) stable"`
+### Ubuntu
+- `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+- `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"`
+## Continue
 - `apt-get update`
 ## install and test docker
 - `sudo apt-get install docker-ce`
