@@ -5,6 +5,7 @@ Use this guide for additional troubleshooting help: https://docs.docker.com/v17.
 ## remove any possibly previously installed docker installations
 `sudo apt-get remove docker docker-engine docker.io`
 ## install official docker repo
+- `sudo apt-get update`
 - `sudo apt-get install \
      apt-transport-https \
      ca-certificates \
