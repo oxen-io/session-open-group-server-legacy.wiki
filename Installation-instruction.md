@@ -27,8 +27,9 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 `chmod u+x /usr/local/bin/docker-compose`
 
 # install LMPCS
-`git clone https://github.com/loki-project/loki-messenger-public-server.git`
+- `git clone https://github.com/loki-project/loki-messenger-public-server.git`
 # install LMPCS git submodules
+- cd loki-messenger-public-server
 - `git submodule init`
 - `git submodule update`
 # make sure permissions on acme.json is correct
