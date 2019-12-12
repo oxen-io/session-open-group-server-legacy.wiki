@@ -1,4 +1,4 @@
-# install docker (debian)
+# 1. Install docker (debian)
 for non-debian-based installation instructions of Docker: https://docs.docker.com/v17.12/install/#server
 
 Use this guide for additional troubleshooting help: https://docs.docker.com/v17.12/install/linux/docker-ce/debian/#set-up-the-repository
@@ -19,17 +19,17 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 - `sudo apt-get install docker-ce`
 - To check to make sure it's all working: `docker run hello-world`
 
-# install docker-compose
+# 2. Install docker-compose
 
 ## create docker-compose script
 `curl -L "https://github.com/docker/compose/releases/download/1.25.0/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 ## make sure it's executable
 `chmod u+x /usr/local/bin/docker-compose`
 
-# install LMPCS
+# 3. Install LMPCS
 - `git clone https://github.com/neuroscr/loki-messenger-public-server.git`
 ## install LMPCS git submodules
-- cd loki-messenger-public-server
+- `cd loki-messenger-public-server`
 - `git submodule init`
 - `git submodule update`
 ## make sure permissions on acme.json is correct
