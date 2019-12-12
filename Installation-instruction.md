@@ -28,15 +28,15 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 
 # install LMPCS
 - `git clone https://github.com/neuroscr/loki-messenger-public-server.git`
-# install LMPCS git submodules
+## install LMPCS git submodules
 - cd loki-messenger-public-server
 - `git submodule init`
 - `git submodule update`
-# make sure permissions on acme.json is correct
+## make sure permissions on acme.json is correct
 `chmod 600 docker/acme.json`
-# set up config
+## set up config
 - `cp loki_template.ini loki.ini`
-# get your PUBKEY
-- replace PUBKEY with your key in this `echo "PUBKEY=true" >> loki.ini` and run
-# start it
-`EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose up`
+## get your PUBKEY
+- replace PUBKEY with your key and run `echo "PUBKEY=true" >> loki.ini`
+## start it
+`EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose up -d`
