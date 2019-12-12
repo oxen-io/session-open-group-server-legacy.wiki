@@ -34,5 +34,9 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 - `git submodule update`
 # make sure permissions on acme.json is correct
 `chmod 600 docker/acme.json`
+# set up config
+- `cp loki_template.ini loki.ini`
+# get your PUBKEY
+- replace PUBKEY with your key in this `echo "PUBKEY=true" >> loki.ini` and run
 # start it
 `EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose up`
