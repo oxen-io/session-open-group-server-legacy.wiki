@@ -41,6 +41,7 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 ### get your PUBKEY
 - replace PUBKEY with your key and run `echo "PUBKEY=true" >> loki.ini`
 ### start it
+Replace `your@email.tld` with your email address and `yourssl.domain.tld` with your public facing hostname. These are required for getting an SSL certification from LetsEncrypt which we will attempt to automatically do for you.
 `EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose up -d`
 
 # Upgrade instruction
