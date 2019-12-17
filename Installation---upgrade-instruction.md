@@ -1,3 +1,9 @@
+# Requirements
+- Hosting with a public IP address
+- make sure you have a working DNS hostname that points to your public IP address. 
+- an email address (LetsEncrypt requires this)
+- We recommend you have at least 4GB of free disk space and 512mb of ram (it may runs with less but use at your own risk)
+
 # Installation
 
 ## 1. Install docker (debian)
