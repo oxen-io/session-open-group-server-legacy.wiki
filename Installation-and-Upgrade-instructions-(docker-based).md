@@ -52,7 +52,7 @@ Replace `your@email.tld` with your email address and `yourssl.domain.tld` with y
 `EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose up -d`
 
 # Upgrade instruction
-- make sure you're in `loki-messenger-public-server`
+- make sure you're in the `loki-messenger-public-server` directory
 - `EMAIL=your@email.tld DOMAIN=yourssl.domain.tld docker-compose down` to stop it from running
 - `git pull` to grab the latest source and configs
 - `git submodule update` to grab any platform changes
