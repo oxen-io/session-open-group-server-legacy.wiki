@@ -2,6 +2,7 @@
 This configuration just runs the backend for a open group server (with no SSL termination). This allow you to put a webserver (that supports reverse proxying) infront of the open group server, so you could:
 - host a different website on the same public ip
 - run multiple copies of the open group server on different ports
+
 This mode runs in HTTP, and Session clients currently require HTTPS, so your webserver must handle the SSL/HTTPS termination.
 YOU SHUOLD ONLY USE THIS IF YOU KNOW HOW TO SET UP SSL AND REVERSE PROXYING ON YOUR OWN
 
