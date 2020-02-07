@@ -4,7 +4,7 @@ This configuration just runs the backend for a open group server (with no SSL te
 - run multiple copies of the open group server on different ports
 
 This mode runs in HTTP, and Session clients currently require HTTPS, so your webserver must handle the SSL/HTTPS termination.
-YOU SHOULD ONLY USE THIS IF YOU KNOW HOW TO SET UP SSL AND REVERSE PROXYING ON YOUR OWN
+#### YOU SHOULD ONLY USE THIS IF YOU KNOW HOW TO SET UP SSL AND REVERSE PROXYING ON YOUR OWN
 
 # Requirements
 - Hosting with a public IP address
