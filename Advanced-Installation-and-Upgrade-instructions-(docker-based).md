@@ -44,7 +44,7 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 ## 3. Install SOGS
 - `git clone https://github.com/loki-project/session-open-group-server.git`
 ### install SOGS git submodules
-- `cd loki-messenger-public-server`
+- `cd session-open-group-server`
 - `git submodule init`
 - `git submodule update`
 ### make sure permissions on acme.json is correct
@@ -59,7 +59,7 @@ Replace `yourssl.domain.tld` with your public facing hostname. These are current
 `DOMAIN=yourssl.domain.tld PORT=7070 docker-compose up -f docker-compose-backend.yml -d`
 
 # Upgrade instruction
-- make sure you're in the `loki-messenger-public-server` directory
+- make sure you're in the `session-open-group-server` directory
 - `DOMAIN=yourssl.domain.tld PORT=7070 docker-compose -f docker-compose-backend.yml down` to stop it from running
 - `git pull` to grab the latest source and configs
 - `git submodule init` to grab any submodule changes
