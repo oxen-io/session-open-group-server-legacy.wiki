@@ -1,1 +1,1 @@
-see Install.md
+see Install.md or docs.loki.network
