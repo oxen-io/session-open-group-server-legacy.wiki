@@ -41,6 +41,7 @@ returns 200 on success
 
 ## verify token works
 `LokiAppDotNetServerAPI::getOrRefreshServerToken`
+token spec: http://206.81.100.146:3000/reference/resources/token/
 `GET /token?access_token=DECODED_TOKEN`
 alternative you can pass access_token via `Authorization` header prefixed with a `Bearer`
 
