@@ -18,9 +18,9 @@ server: `getChallengeHandler` https://github.com/loki-project/session-open-group
 
 `GET /loki/v1/get_challenge?pubKey=PUBKEY`
 returns an encrypted string (libloki.crypto.decryptToken) with your token
-422 is no pubkey
-401 if pubkey isn't whitelisted and whitelist is active
-500 if error getting challenge (internal communication failure)
+- 422 is no pubkey
+- 401 if pubkey isn't whitelisted and whitelist is active
+- 500 if error getting challenge (internal communication failure)
 
 ## submit challenge
 desktop: `LokiAppDotNetServerAPI::submitToken`
@@ -34,10 +34,11 @@ body: JSON encoded:
   token: DECODED_TOKEN
 }
 This marks the gotten token as active (otherwise the token is inert)
-returns 200 on success
-422 is no pubkey or no token
-401 is not whitelisted or invalid (expired)
-500 if can't confirm or non-invalid error
+returns 
+- 200 on success
+- 422 is no pubkey or no token
+- 401 is not whitelisted or invalid (expired)
+- 500 if can't confirm or non-invalid error
 
 ## verify token works
 `LokiAppDotNetServerAPI::getOrRefreshServerToken`
