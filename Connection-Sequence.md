@@ -1,12 +1,12 @@
 # Prechecks
-`LokiPublicChatFactoryAPI::validServer` https://github.com/loki-project/session-desktop/blob/clearnet/js/modules/loki_public_chat_api.js
+Desktop: `LokiPublicChatFactoryAPI::validServer` https://github.com/loki-project/session-desktop/blob/clearnet/js/modules/loki_public_chat_api.js
 
 This makes sure the server:
 - is online
 - has a valid SSL certificate (unless it's a .loki TLD)
 
 # Get a valid token
-`LokiPublicChatFactoryAPI::findOrCreateServer` =>
+Desktop: `LokiPublicChatFactoryAPI::findOrCreateServer` =>
 `LokiAppDotNetServerAPI::getOrRefreshServerToken`
 https://github.com/loki-project/session-desktop/blob/clearnet/js/modules/loki_app_dot_net_api.js
 
