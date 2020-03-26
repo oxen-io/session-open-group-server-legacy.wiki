@@ -14,9 +14,11 @@ Try to get a valid token, if you fail to get a token, then likely not on the whi
 
 ## get token
 desktop: `LokiAppDotNetServerAPI::requestToken`
+
 server: `getChallengeHandler` https://github.com/loki-project/session-open-group-server/blob/master/dialects/token/dialect_tokens_handlers.js
 
 `GET /loki/v1/get_challenge?pubKey=PUBKEY`
+
 returns an encrypted string (libloki.crypto.decryptToken) with your token
 - 422 is no pubkey
 - 401 if pubkey isn't whitelisted and whitelist is active
@@ -24,6 +26,7 @@ returns an encrypted string (libloki.crypto.decryptToken) with your token
 
 ## submit challenge
 desktop: `LokiAppDotNetServerAPI::submitToken`
+
 server: `submitChallengeHandler` https://github.com/loki-project/session-open-group-server/blob/master/dialects/token/dialect_tokens_handlers.js
 
 `POST /loki/v1/submit_challenge`
@@ -33,6 +36,7 @@ body: JSON encoded:
   pubKey: PUBKEY,
   token: DECODED_TOKEN
 }
+
 This marks the gotten token as active (otherwise the token is inert)
 returns 
 - 200 on success
@@ -42,8 +46,11 @@ returns
 
 ## verify token works
 `LokiAppDotNetServerAPI::getOrRefreshServerToken`
+
 token spec: http://206.81.100.146:3000/reference/resources/token/
+
 `GET /token?access_token=DECODED_TOKEN`
+
 alternative you can pass access_token via `Authorization` header prefixed with a `Bearer`
 
 401 means token is not valid and a new one should be fetched (this can happen if the DB gets wiped)
