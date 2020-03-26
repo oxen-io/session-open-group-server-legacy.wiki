@@ -5,7 +5,7 @@ This makes sure the server:
 - is online
 - has a valid SSL certificate (unless it's a .loki TLD)
 
-# Step 1
+# Get a valid token
 `LokiPublicChatFactoryAPI::findOrCreateServer` =>
 `LokiAppDotNetServerAPI::getOrRefreshServerToken`
 https://github.com/loki-project/session-desktop/blob/clearnet/js/modules/loki_app_dot_net_api.js
@@ -47,3 +47,8 @@ alternative you can pass access_token via `Authorization` header prefixed with a
 
 401 means token is not valid and a new one should be fetched (this can happen if the DB gets wiped)
 otherwise expect a 200 with a JSON object
+
+# Normal usage
+if any request returns any 4xx code, this likely means your token is invalid and you need a new token.
+on Desktop, if we get a 401, we immediately request a token (refresh)
+
