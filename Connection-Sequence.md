@@ -30,12 +30,16 @@ desktop: `LokiAppDotNetServerAPI::submitToken`
 server: `submitChallengeHandler` https://github.com/loki-project/session-open-group-server/blob/master/dialects/token/dialect_tokens_handlers.js
 
 `POST /loki/v1/submit_challenge`
+
 headers: `Content-Type`: `application/json`
+
 body: JSON encoded:
+```
 {
   pubKey: PUBKEY,
   token: DECODED_TOKEN
 }
+```
 
 This marks the gotten token as active (otherwise the token is inert)
 returns 
