@@ -56,7 +56,7 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 ### start it
 Replace `yourssl.domain.tld` with your public facing hostname. These are currently required for attachments to work properly. If you're running an additional open group server, feel free to change the port to bind to, as you won't want any conflicts and be sure your reverse proxy knows which one is which.
 
-`DOMAIN=yourssl.domain.tld PORT=7070 docker-compose up -f docker-compose-backend.yml -d`
+`DOMAIN=yourssl.domain.tld PORT=7070 docker-compose -f docker-compose-backend.yml up -d`
 
 # Upgrade instruction
 - make sure you're in the `session-open-group-server` directory
