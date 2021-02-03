@@ -51,8 +51,8 @@ or https://docs.docker.com/v17.12/install/linux/docker-ce/ubuntu/
 `chmod 600 docker/acme.json`
 ### set up config
 - `cp loki_template.ini loki.ini`
-### get your PUBKEY
-- replace PUBKEY with your key and run `echo "PUBKEY=true" >> loki.ini`
+### Give yourself moderator access
+- replace PUBKEY with your Session ID and run `echo "PUBKEY=true" >> loki.ini`
 ### start it
 Replace `yourssl.domain.tld` with your public facing hostname. These are currently required for attachments to work properly. If you're running an additional open group server, feel free to change the port to bind to, as you won't want any conflicts and be sure your reverse proxy knows which one is which.
 
